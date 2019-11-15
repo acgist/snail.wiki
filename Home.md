@@ -1,1 +1,1 @@
-Welcome to the snail wiki!
+[帮助](https://gitee.com/acgist/snail/wikis)
