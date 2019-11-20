@@ -62,7 +62,7 @@ Maven：3.6.0+
 
 #### 编译
 
-```
+```bash
 mvn clean package -P release -D skipTests
 ```
 
@@ -70,7 +70,7 @@ mvn clean package -P release -D skipTests
 
 #### 运行
 
-```
+```bash
 # Linux
 java -server -Xms128m -Xmx256m -jar snail-{version}.jar
 
@@ -80,7 +80,7 @@ javaw -server -Xms128m -Xmx256m -jar snail-{version}.jar
 
 > HTTP下载大文件时，建议优化JVM参数`-XX:NewRatio=2 -XX:SurvivorRatio=2`
 
-```
+```bash
 # Linux
 java -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{version}.jar
 
@@ -222,6 +222,6 @@ BT任务上传速度是下载速度的四分之一，任务只要开始下载都
 
 ###### 实例
 
-```
+```bash
 java -server -Xms128m -Xmx256m -jar snail-{version}.jar [gui|daemo]
 ```
