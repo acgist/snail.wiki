@@ -71,16 +71,22 @@ mvn clean package -P release -D skipTests
 #### 运行
 
 ```
+# Linux
 java -server -Xms128m -Xmx256m -jar snail-{version}.jar
+
+# Windows
+javaw -server -Xms128m -Xmx256m -jar snail-{version}.jar
 ```
 
 > HTTP下载大文件时，建议优化JVM参数`-XX:NewRatio=2 -XX:SurvivorRatio=2`
 
 ```
+# Linux
 java -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{version}.jar
-```
 
-> Window使用`javaw`替换`java`
+#Windows
+javaw -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{version}.jar
+```
 
 #### 进阶
 
