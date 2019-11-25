@@ -66,7 +66,11 @@ Maven：3.6.0+
 mvn clean package -P release -D skipTests
 ```
 
-> 编译系统和运行系统不一致时，添加参数：-D javafx.platform=win|mac|linux
+> 编译系统和运行系统不一致时添加参数：-D javafx.platform=win|mac|linux
+
+```bash
+mvn clean package -P release -D skipTests -D javafx.platform=win
+```
 
 #### 运行
 
