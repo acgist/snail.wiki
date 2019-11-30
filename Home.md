@@ -230,7 +230,7 @@ java -server -Xms128m -Xmx256m -jar snail-{version}.jar [gui|daemo]
 
 ### 内存溢出
 
-使用FTP、HTTP下载大文件时建议优化JVM参数：`-XX:NewRatio=2 -XX:SurvivorRatio=2`
+使用FTP、HTTP下载大文件时如果出现内存泄露，建议优化JVM参数：`-XX:NewRatio=2 -XX:SurvivorRatio=2`
 
 ```bash
 # Linux
@@ -239,9 +239,3 @@ java -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{ve
 # Windows
 javaw -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{version}.jar
 ```
-
-### CPU占用过高
-
-下载时如果CPU占用过高建议优化JVM参数：`-Xms128m -Xmx256m`
-
-> 如果配置后依旧存在问题，可以适当调整内存大小。
