@@ -33,6 +33,8 @@
 	* [系统通知](#系统通知)
 	* [启动参数](#启动参数)
 	* [后台模式](#后台模式)
+* [常见问题](#常见问题)
+	* [内存溢出](#内存溢出)
 
 ## 隐私
 
@@ -85,16 +87,6 @@ java -server -Xms128m -Xmx256m -jar snail-{version}.jar
 
 # Windows
 javaw -server -Xms128m -Xmx256m -jar snail-{version}.jar
-```
-
-> FTP、HTTP下载大文件时建议优化JVM参数：`-XX:NewRatio=2 -XX:SurvivorRatio=2`
-
-```bash
-# Linux
-java -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{version}.jar
-
-# Windows
-javaw -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{version}.jar
 ```
 
 #### 进阶
@@ -233,4 +225,18 @@ BT任务上传速度是下载速度的四分之一，任务只要开始下载都
 
 ```bash
 java -server -Xms128m -Xmx256m -jar snail-{version}.jar [gui|daemo]
+```
+
+## 常见问题
+
+### 内存溢出
+
+使用FTP、HTTP下载大文件时如果出现内存泄露，建议优化JVM参数：`-XX:NewRatio=2 -XX:SurvivorRatio=2`
+
+```bash
+# Linux
+java -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{version}.jar
+
+# Windows
+javaw -server -Xms128m -Xmx256m -XX:NewRatio=2 -XX:SurvivorRatio=2 -jar snail-{version}.jar
 ```
