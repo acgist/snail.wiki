@@ -59,6 +59,18 @@
 
 [最新稳定版本下载](https://gitee.com/acgist/snail/attach_files)（解压可以直接运行）
 
+###### 附件说明
+
+|文件|描述|
+|:--|:--|
+|SnailLauncher.exe|Windows启动器|
+|SnailIcon-v1.0.zip|图标字体|
+|snail-mac-vx.x.x.zip|Mac稳定版|
+|snail-linux-vx.x.x.zip|Linux稳定版|
+|snail-windows-vx.x.x.zip|Windows稳定版|
+
+> 下载对应系统稳定版解压即可运行，Windows启动器和图标字体不用下载。
+
 ### 使用
 
 #### 环境
