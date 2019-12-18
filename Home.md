@@ -161,19 +161,19 @@ BT任务上传速度是下载速度的四分之一，任务只要开始下载都
 
 #### 内网穿透原理
 
-主要使用技术：UPNP、STUN，优先使用UPNP进行端口映射，如果映射失败再使用STUN实现穿透。
-
 |协议|传输协议|
 |:--|:--:|
 |UPNP|TCP、UDP|
 |STUN|UDP|
 
+优先使用UPNP进行端口映射，如果映射失败再使用STUN实现穿透。
+
 #### UPNP映射失败原因
 
-1. 处于多重路由网络环境
-2. 路由没有开启UPNP功能
-3. 系统没有自动获取IP
-4. 其他错误原因
+* 处于多重路由网络环境
+* 路由没有开启UPNP功能
+* 系统没有自动获取IP
+* 其他错误原因
 
 ### 优化下载体验
 
@@ -212,17 +212,44 @@ d4:type4:TEXT4:body7:messagee
 
 |名称|类型|请求主体|响应主体|
 |:--|:--|:--|:--|
-|GUI注册|GUI|-|SUCCESS/FAIL/失败原因|
+|GUI注册|GUI|-|SUCCESS/失败原因|
 |文本消息|TEXT|文本|文本|
 |关闭连接|CLOSE|-|-|
 |唤醒窗口|NOTIFY|-|-|
 |关闭程序|SHUTDOWN|-|-|
-|新建任务|TASK_NEW|B编码Map：下载链接`url`和种子文件选择列表`files`|SUCCESS/FAIL/失败原因|
-|任务列表|TASK_LIST|-|B编码任务列表|
-|开始任务|TASK_START|任务ID|SUCCESS/FAIL/失败原因|
-|暂停任务|TASK_PAUSE|任务ID|SUCCESS/FAIL/失败原因|
-|删除任务|TASK_DELETE|任务ID|SUCCESS/FAIL/失败原因|
+|新建任务|TASK_NEW|B编码Map|SUCCESS/失败原因|
+|任务列表|TASK_LIST|-|B编码List|
+|开始任务|TASK_START|任务ID|SUCCESS/失败原因|
+|暂停任务|TASK_PAUSE|任务ID|SUCCESS/失败原因|
+|删除任务|TASK_DELETE|任务ID|SUCCESS/失败原因|
 |响应消息|RESPONSE|文本|文本|
+
+###### 新建任务请求主体
+
+|名称|必要|描述|
+|:--|:--|:--|
+|url|√|下载链接|
+|files|○|种子文件选择列表|
+
+###### 任务列表响应主体
+
+|名称|必要|描述|
+|:--|:--|:--|
+|id|√|任务ID|
+|createDate|√|创建时间|
+|modifyDate|√|修改时间|
+|name|√|任务名称|
+|type|√|任务协议|
+|fileType|√|文件类型|
+|file|√|文件路径或目录路径|
+|url|√|下载链接|
+|torrent|○|种子文件路径|
+|status|√|任务状态|
+|size|√|文件大小|
+|endDate|○|完成时间|
+|description|○|下载描述|
+
+*√=必要、○-可选*
 
 ### 系统通知
 
