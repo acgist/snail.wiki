@@ -257,9 +257,17 @@ d4:type4:TEXT4:body7:messagee
 
 |名称|类型|主体|
 |:--|:--|:--|
-|提示窗口|ALERT|B编码Map：类型`type`、标题`title`和内容`message`|
-|提示消息|NOTICE|B编码Map：类型`type`、标题`title`和内容`message`|
+|提示窗口|ALERT|B编码Map|
+|提示消息|NOTICE|B编码Map|
 |刷新任务|REFRESH|-|
+
+###### 提示窗口和提示消息主体
+
+|名称|必要|描述|
+|:--|:--|:--|
+|type|√|类型|
+|title|√|标题|
+|message|√|内容|
 
 ### 后台模式
 
