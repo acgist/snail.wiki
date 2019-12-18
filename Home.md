@@ -70,8 +70,8 @@
 |snail-windows-vx.x.x.zip|Windows稳定版|
 
 * 下载对应系统稳定版解压即可运行
-* Windows启动器和图标字体不用下载
-* 带有`-without-jre`版本需要自己安装Java运行环境
+* 不用下载Windows启动器和图标字体
+* 带有`-without-jre`字样版本需要自己安装Java运行环境
 
 ### 使用
 
