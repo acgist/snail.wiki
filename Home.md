@@ -12,6 +12,7 @@
 		* [环境](#环境)
 		* [编译](#编译)
 		* [运行](#运行)
+		* [统计](#统计)
 		* [进阶](#进阶)
 	* [视频播放](#视频播放)
 	* [BT任务](#bt任务)
@@ -102,6 +103,10 @@ java -server -Xms128m -Xmx256m -jar snail-{version}.jar
 # Windows
 javaw -server -Xms128m -Xmx256m -jar snail-{version}.jar
 ```
+
+#### 统计
+
+统计页面信息关闭软件后不会记录，所以部分信息不会累计。
 
 #### 进阶
 
