@@ -296,12 +296,12 @@ d4:type4:TEXT4:body7:messagee
 
 |参数|默认|描述|
 |:--:|:--|:--|
-|`args[0]`|`gui`|`gui`：本地GUI；`daemo`：后台模式；|
+|`mode`|`native`|`native`：本地GUI；`extend`：扩展GUI（后台模式）；|
 
 ###### 示例
 
 ```bash
-java -server -Xms128m -Xmx256m -jar snail-{version}.jar [gui|daemo]
+java -server -Xms128m -Xmx256m -jar snail-{version}.jar [native|extend]
 ```
 
 ## 常见问题
