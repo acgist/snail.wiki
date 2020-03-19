@@ -40,7 +40,7 @@
 ## 隐私
 
 * 除了下载任务以外不会采集其他任何信息
-* 除了用于必要的下载和上传任务而进行数据传输，不会有其他任何的数据传输
+* 除了用于必要的下载和上传任务而进行数据传输外不会有其他任何的数据传输
 
 ### 你的行为
 
@@ -301,7 +301,7 @@ d4:type4:TEXT4:body7:messagee
 ###### 示例
 
 ```bash
-java -server -Xms128m -Xmx256m -jar snail-{version}.jar [native|extend]
+java -server -Xms128m -Xmx256m -jar snail-{version}.jar mode=[native|extend]
 ```
 
 ## 常见问题
