@@ -95,7 +95,7 @@ mvn clean package -P release -D skipTests
 ```bash
 mvn clean package -P release -D skipTests -D javafx.platform=win
 ```
-#### 编译
+#### 乱码
 
 Windows控制台乱码设置编码：`chcp 65001`
 
