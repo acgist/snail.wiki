@@ -11,6 +11,7 @@
 	* [使用](#使用)
 		* [环境](#环境)
 		* [编译](#编译)
+		* [乱码](#乱码)
 		* [运行](#运行)
 		* [统计](#统计)
 		* [进阶](#进阶)
@@ -94,6 +95,11 @@ mvn clean package -P release -D skipTests
 ```bash
 mvn clean package -P release -D skipTests -D javafx.platform=win
 ```
+#### 编译
+
+Windows控制台乱码设置编码：`chcp 65001`
+
+添加启动参数：`"-Dfile.encoding=UTF-8"`
 
 #### 运行
 
