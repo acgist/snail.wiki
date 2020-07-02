@@ -307,7 +307,7 @@ d4:type4:TEXT4:body7:messagee
 ###### 示例
 
 ```bash
-java -server -Xms128m -Xmx256m -jar snail-{version}.jar mode=[native|extend]
+java -server -Xms128m -Xmx256m -jar snail.javafx-{version}.jar mode=[native|extend]
 ```
 
 ## 常见问题
